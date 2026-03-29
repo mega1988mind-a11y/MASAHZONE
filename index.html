@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مصحتك - توعية وعلاج الإدمان | دعم سري وعلاجي للتعافي">
+    <title>مصحتك | توعية وعلاج الإدمان</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+        body { font-family: 'Cairo', sans-serif; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/id/1015/2000/1200'); background-size: cover; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <nav class="bg-teal-700 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-heart-pulse text-3xl"></i>
+                <h1 class="text-2xl font-bold">مصحتك</h1>
+            </div>
+            <div class="hidden md:flex gap-8 text-lg">
+                <a href="#home" class="hover:text-teal-200">الرئيسية</a>
+                <a href="#about" class="hover:text-teal-200">عن مصحتك</a>
+                <a href="#addiction" class="hover:text-teal-200">ما هو الإدمان؟</a>
+                <a href="#treatment" class="hover:text-teal-200">طرق العلاج</a>
+                <a href="#team" class="hover:text-teal-200">فريقنا</a>
+                <a href="#contact" class="hover:text-teal-200">تواصل معنا</a>
+            </div>
+            <button onclick="toggleMobileMenu()" class="md:hidden text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-teal-800 px-6 py-4">
+            <a href="#home" class="block py-2">الرئيسية</a>
+            <a href="#about" class="block py-2">عن مصحتك</a>
+            <a href="#addiction" class="block py-2">ما هو الإدمان؟</a>
+            <a href="#treatment" class="block py-2">طرق العلاج</a>
+            <a href="#team" class="block py-2">فريقنا</a>
+            <a href="#contact" class="block py-2">تواصل معنا</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero-bg text-white py-24">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-5xl font-bold mb-6">مصحتك.. بداية طريق التعافي</h2>
+            <p class="text-2xl mb-8">توعية • دعم • علاج الإدمان بسرية تامة وأمان</p>
+            <a href="#contact" class="bg-white text-teal-700 px-10 py-4 rounded-full text-xl font-semibold hover:bg-teal-100 inline-flex items-center gap-3">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                ابدأ رحلتك الآن
+            </a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-teal-700">عن مصحتك</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-lg leading-relaxed">
+                        مصحتك مبادرة توعوية وعلاجية هدفها مساعدة كل شخص يعاني من الإدمان أو يبحث عن معلومات موثوقة. 
+                        نحن نؤمن أن الإدمان مرض قابل للعلاج، وليس ضعفًا أو عيبًا.
+                    </p>
+                    <p class="text-lg leading-relaxed mt-6">
+                        نقدم معلومات علمية، نصائح وقائية، وطرق علاج حديثة، ونربطك بفريق متخصص يتواصل معك بسرية تامة.
+                    </p>
+                </div>
+                <div class="bg-teal-50 p-8 rounded-3xl text-center">
+                    <i class="fa-solid fa-shield-halved text-8xl text-teal-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold">سرية • أمان • دعم مستمر</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ما هو الإدمان -->
+    <section id="addiction" class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-teal-700">ما هو الإدمان؟</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-brain text-4xl text-teal-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-4">تعريف الإدمان</h3>
+                    <p>رغبة قهرية في تعاطي مادة أو سلوك معين، مع زيادة الجرعة وصعوبة التوقف رغم الأضرار.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-heart-crack text-4xl text-teal-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-4">الأعراض الشائعة</h3>
+                    <p>قلق، اكتئاب، تغيرات مزاجية، مشاكل صحية، انسحاب اجتماعي، وفقدان السيطرة.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-lightbulb text-4xl text-teal-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-4">الإدمان مرض.. مش ضعف</h3>
+                    <p>يؤثر على المخ والسلوك، ويحتاج علاجًا علميًا مثل أي مرض مزمن.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- طرق العلاج -->
+    <section id="treatment" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-teal-700">طرق العلاج الفعّالة</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-teal-100 w-20 h-20 mx-auto rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-user-doctor text-4xl text-teal-700"></i>
+                    </div>
+                    <h4 class="font-bold text-xl">العلاج الدوائي</h4>
+                    <p class="text-sm mt-3">تخفيف أعراض الانسحاب تحت إشراف طبي</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-teal-100 w-20 h-20 mx-auto rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-brain text-4xl text-teal-700"></i>
+                    </div>
+                    <h4 class="font-bold text-xl">العلاج النفسي</h4>
+                    <p class="text-sm mt-3">علاج سلوكي معرفي (CBT) وجلسات فردية</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-teal-100 w-20 h-20 mx-auto rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-users text-4xl text-teal-700"></i>
+                    </div>
+                    <h4 class="font-bold text-xl">العلاج الجماعي</h4>
+                    <p class="text-sm mt-3">مجموعات الدعم والتأهيل النفسي</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-teal-100 w-20 h-20 mx-auto rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-house-medical text-4xl text-teal-700"></i>
+                    </div>
+                    <h4 class="font-bold text-xl">برامج التأهيل</h4>
+                    <p class="text-sm mt-3">إعادة الاندماج في المجتمع والعمل</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فريقنا -->
+    <section id="team" class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-teal-700">فريقنا المتخصص</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl overflow-hidden shadow text-center p-6">
+                    <i class="fa-solid fa-user-doctor text-6xl text-teal-600 mb-4"></i>
+                    <h4 class="font-bold text-xl">د. أحمد محمد</h4>
+                    <p class="text-teal-600">استشاري علاج الإدمان والطب النفسي</p>
+                    <p class="text-sm mt-4">15 سنة خبرة في برامج التعافي</p>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow text-center p-6">
+                    <i class="fa-solid fa-user-nurse text-6xl text-teal-600 mb-4"></i>
+                    <h4 class="font-bold text-xl">د. سارة علي</h4>
+                    <p class="text-teal-600">أخصائية نفسية وعلاج سلوكي</p>
+                    <p class="text-sm mt-4">متخصصة في علاج الإدمان للشباب</p>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow text-center p-6">
+                    <i class="fa-solid fa-hands-holding-child text-6xl text-teal-600 mb-4"></i>
+                    <h4 class="font-bold text-xl">م. خالد حسن</h4>
+                    <p class="text-teal-600">مستشار تأهيل ودعم أسري</p>
+                    <p class="text-sm mt-4">مساعدة الأسر على دعم المتعافي</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- نموذج التواصل (آخر الصفحة) -->
+    <section id="contact" class="py-20 bg-teal-700 text-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4">تواصل معنا</h2>
+            <p class="text-center mb-12 text-teal-200">املأ البيانات وسيتواصل معك أحد أعضاء الفريق في أقرب وقت</p>
+            
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
+                <!-- Access Key هنا -->
+                <input type="hidden" name="access_key" value="dbbb50bb-0c12-48b7-ada7-939f023b9d5c">
+                
+                <!-- الإيميل اللي هيوصلك عليه -->
+                <input type="hidden" name="email_to" value="mega1988mind@gmail.com">
+                
+                <!-- موضوع الرسالة -->
+                <input type="hidden" name="subject" value="طلب تواصل جديد من موقع مصحتك">
+                
+                <!-- حقل اختياري عشان تحمي من السبام -->
+                <input type="hidden" name="from_name" value="موقع مصحتك">
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" name="name" placeholder="الاسم الكامل" required
+                           class="w-full px-6 py-4 rounded-2xl bg-white/10 border border-white/30 focus:outline-none focus:border-white placeholder:text-teal-200 text-white">
+                    <input type="tel" name="phone" placeholder="رقم التليفون" required
+                           class="w-full px-6 py-4 rounded-2xl bg-white/10 border border-white/30 focus:outline-none focus:border-white placeholder:text-teal-200 text-white">
+                </div>
+                
+                <input type="email" name="email" placeholder="البريد الإلكتروني" required
+                       class="w-full px-6 py-4 rounded-2xl bg-white/10 border border-white/30 focus:outline-none focus:border-white placeholder:text-teal-200 text-white">
+                
+                <textarea name="message" rows="5" placeholder="اكتب رسالتك أو استشارتك هنا..." required
+                          class="w-full px-6 py-4 rounded-2xl bg-white/10 border border-white/30 focus:outline-none focus:border-white placeholder:text-teal-200 text-white"></textarea>
+                
+                <button type="submit"
+                        class="w-full bg-white text-teal-700 py-5 rounded-3xl text-xl font-bold hover:bg-teal-100 transition flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    إرسال الرسالة
+                </button>
+            </form>
+            
+            <p id="successMsg" class="hidden text-center mt-8 text-teal-200 text-lg font-semibold">
+                ✅ تم إرسال طلبك بنجاح!<br>سيتواصل معك أحد أعضاء الفريق قريبًا
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-sm">© 2026 مصحتك - جميع الحقوق محفوظة</p>
+            <p class="text-xs mt-4 text-gray-400">   مبادرة توعوية للتوعيه من مخاطر الادمان وطرق علاجة و نوصلك لمكان علاج امن و مناسب لامكانياتك </p>
+            
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        const form = document.getElementById('contactForm');
+        const successMsg = document.getElementById('successMsg');
+
+        form.addEventListener('submit', function(e) {
+            // مش هنعمل preventDefault عشان Web3Forms يشتغل
+            successMsg.classList.add('hidden'); // نرجعها مخفية أولاً
+        });
+
+        // بعد الإرسال الناجح (Web3Forms بيضيف _next parameter)
+        window.addEventListener('load', () => {
+            if (window.location.search.includes('success')) {
+                successMsg.classList.remove('hidden');
+                form.reset();
+            }
+        });
+    </script>
+</body>
+</html>
